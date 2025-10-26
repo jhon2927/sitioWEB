@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SolarTech - Especialistas en energía solar y domótica en Colombia. Paneles solares, automatización del hogar, ahorro energético y sistemas inteligentes. ¡Cotización gratuita!">
+    <meta name="keywords" content="energía solar Colombia, paneles solares, domótica, hogar inteligente, automatización, ahorro energético, sistemas solares, energía renovable, instalación paneles solares">
+    <meta name="author" content="SolarTech">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Spanish">
+    <meta name="geo.region" content="CO">
+    <meta name="geo.placename" content="Colombia">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="SolarTech - Energía Solar y Domótica en Colombia">
+    <meta property="og:description" content="Reduce tu factura eléctrica hasta 90% con nuestros sistemas solares. Automatización inteligente para tu hogar. ¡Cotización gratuita!">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CO">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SolarTech - Energía Solar y Domótica">
+    <meta name="twitter:description" content="Especialistas en energía solar y domótica en Colombia. Ahorra hasta 90% en tu factura eléctrica.">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Helios Energia y Ingenieria",
+        "description": "Especialistas en energía solar y domótica en Colombia",
+        "url": "",
+        "logo": "",
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "customer service",
+            "availableLanguage": ["Spanish"]
+        },
+        "areaServed": "Colombia",
+        "serviceType": ["Energía Solar", "Domótica", "Automatización del Hogar"]
+    }
+    </script>
+    
+    <title>Helios - Energía y Ingenieria | Ahorra hasta 90% en tu Factura</title>
+    <link rel="canonical" href="">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(190, 77, 38, 0.749);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            transition: all 0.3s ease;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .nav-link:hover, .nav-link.active {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        /* Mobile Menu */
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        .mobile-menu {
+            display: none;
+            position: fixed;
+            top: 80px;
+            left: 0;
+            right: 0;
+            background: rgba(13, 110, 253, 0.98);
+            backdrop-filter: blur(10px);
+            z-index: 999;
+            padding: 1rem 0;
+        }
+
+        .mobile-menu.active {
+            display: block;
+            animation: slideDown 0.3s ease;
+        }
+
+        @keyframes slideDown {
+            from { transform: translateY(-100%); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .mobile-nav-link {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 1rem 2rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .mobile-nav-link:hover, .mobile-nav-link.active {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Pages */
+        .page {
+            display: none;
+            min-height: 100vh;
+            padding-top: 80px;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="2" fill="rgba(255,255,255,0.1)"/></svg>') repeat;
+            animation: float 20s infinite linear;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            100% { transform: translateY(-100px); }
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            opacity: 0;
+            animation: slideUp 1s ease 0.5s forwards;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0;
+            animation: slideUp 1s ease 0.7s forwards;
+        }
+
+        .cta-button {
+            background: linear-gradient(45deg, #ff6b35, #f7931e);
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            opacity: 0;
+            animation: slideUp 1s ease 0.9s forwards;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(255, 107, 53, 0.3);
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Content Sections */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #2c3e50;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #2c3e50;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* Vision & Mission */
+        .vision-mission {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+
+        .vm-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .vm-card {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .vm-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .vm-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 1.5rem;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+        }
+
+        /* Contact Form */
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-group {
+            margin-bottom: 2rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e0e6ed;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            background: #f8f9fa;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: #667eea;
+            background: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.2);
+        }
+
+        .submit-btn {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+        }
+
+        /* Solar Calculator Button */
+        .calculator-section {
+            text-align: center;
+            padding: 60px 0;
+            background: linear-gradient(135deg, #ffeaa7 0%, #fab1a0 100%);
+        }
+
+        .calculator-btn {
+            background: linear-gradient(45deg, #2d3436, #636e72);
+            color: white;
+            padding: 20px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .calculator-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(45, 52, 54, 0.3);
+        }
+
+        /* Calculator Page */
+        .calculator-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .calculator-form {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            margin-bottom: 3rem;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .result-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 2rem;
+            display: none;
+        }
+
+        .result-value {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin: 1rem 0;
+        }
+
+        /* Info Cards */
+        .info-section {
+            margin-top: 4rem;
+        }
+
+        .info-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .info-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .info-card h3 {
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        .footer {
+            background: #2c3e50;
+            color: white;
+            padding: 3rem 0 1rem;
+            margin-top: 0;
+            position: relative;
+            z-index: 10;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 1rem;
+            color: #ecf0f1;
+        }
+
+        .footer-section p, .footer-section li {
+            color: #bdc3c7;
+            line-height: 1.6;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            text-decoration: none;
+            border-radius: 50%;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+
+        .social-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #34495e;
+            margin-top: 2rem;
+            padding-top: 1rem;
+            text-align: center;
+            color: #95a5a6;
+        }
+
+        /* Animation Classes */
+        .fade-in {
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+
+            .mobile-menu-toggle {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .vm-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-container {
+                padding: 0 1rem;
+            }
+
+            .section {
+                padding: 60px 0;
+            }
+
+            .container {
+                padding: 0 1rem;
+            }
+
+            .contact-form,
+            .calculator-form {
+                padding: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .card,
+            .info-card,
+            .vm-card {
+                padding: 1.5rem;
+            }
+
+            .social-links {
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Navegación principal">
+        <div class="nav-container">
+            <a href="#" class="logo" onclick="showPage('home')" aria-label="Helios Energia y Ingenieria - Ir al inicio"> Helios Energia y Ingenieria</a>
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link active" onclick="showPage('home')" aria-label="Página de inicio">Inicio</a></li>
+                <li><a href="#" class="nav-link" onclick="showPage('solar')" aria-label="Servicios de energía solar">Energía Solar</a></li>
+                <li><a href="#" class="nav-link" onclick="showPage('domotica')" aria-label="Servicios de domótica">Domótica</a></li>
+                <li><a href="#" class="nav-link" onclick="showPage('calculator')" aria-label="Calculadora solar">Calculadora</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Abrir menú móvil">☰</button>
+        </div>
+        <div id="mobile-menu" class="mobile-menu">
+            <a href="#" class="mobile-nav-link active" onclick="showPage('home'); closeMobileMenu()">Inicio</a>
+            <a href="#" class="mobile-nav-link" onclick="showPage('solar'); closeMobileMenu()">Energía Solar</a>
+            <a href="#" class="mobile-nav-link" onclick="showPage('domotica'); closeMobileMenu()">Domótica</a>
+            <a href="#" class="mobile-nav-link" onclick="showPage('calculator'); closeMobileMenu()">Calculadora</a>
+        </div>
+    </nav>
+
+    <!-- HOME PAGE -->
+    <div id="home" class="page active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Energía Solar y Domótica</h1>
+                <p>Transformamos tu hogar en un espacio inteligente y sostenible con las mejores soluciones en energía renovable y automatización</p>
+                <a href="#contact" class="cta-button" onclick="scrollToContact()">Contáctanos Ahora</a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Nuestros Servicios</h2>
+                <div class="cards-grid">
+                    <div class="card fade-in">
+                        <h3>🌞 Energía Solar</h3>
+                        <p>Instalación de paneles solares de alta eficiencia. Reducí tu factura eléctrica hasta un 90% con tecnología de última generación y garantía extendida.</p>
+                    </div>
+                    <div class="card fade-in">
+                        <h3>🏠 Domótica</h3>
+                        <p>Automatización inteligente para tu hogar. Controlá luces, temperatura, seguridad y más desde tu smartphone con sistemas integrados.</p>
+                    </div>
+                    <div class="card fade-in">
+                        <h3>⚡ Sistemas Híbridos</h3>
+                        <p>Combinamos energía solar con domótica para crear hogares completamente autónomos e inteligentes. La solución del futuro, hoy.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vision & Mission -->
+        <section class="section vision-mission">
+            <div class="container">
+                <h2 class="section-title">Nuestra Visión y Misión</h2>
+                <div class="vm-grid">
+                    <div class="vm-card fade-in">
+                        <div class="vm-icon">🎯</div>
+                        <h3>Misión</h3>
+                        <p>Proporcionar soluciones energéticas sostenibles e inteligentes que mejoren la calidad de vida de nuestros clientes, reduciendo su huella de carbono y optimizando el consumo energético a través de tecnología avanzada y servicio personalizado.</p>
+                    </div>
+                    <div class="vm-card fade-in">
+                        <div class="vm-icon">🔮</div>
+                        <h3>Visión</h3>
+                        <p>Ser la empresa líder en energía solar y domótica en la región, reconocida por la innovación, calidad y compromiso ambiental, contribuyendo a un futuro más sostenible y tecnológicamente avanzado.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Contáctanos</h2>
+                <form class="contact-form" onsubmit="submitForm(event)">
+                    <div class="form-group">
+                        <label for="name">Nombre Completo *</label>
+                        <input type="text" id="name" name="name" required maxlength="100">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico *</label>
+                        <input type="email" id="email" name="email" required maxlength="100">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Teléfono</label>
+                        <input type="tel" id="phone" name="phone" maxlength="20">
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Servicio de Interés</label>
+                        <select id="service" name="service">
+                            <option value="">Selecciona un servicio</option>
+                            <option value="energia-solar">Energía Solar</option>
+                            <option value="domotica">Domótica</option>
+                            <option value="sistema-hibrido">Sistema Híbrido</option>
+                            <option value="consultoria">Consultoría</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje *</label>
+                        <textarea id="message" name="message" rows="5" required maxlength="500" placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Enviar Consulta</button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <!-- SOLAR ENERGY PAGE -->
+    <div id="solar" class="page">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Energía Solar</h1>
+                <p>Aprovecha la energía del sol para un futuro más sostenible y económico</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Soluciones en Energía Solar</h2>
+                <div class="cards-grid">
+                    <div class="card">
+                        <h3>🏠 Residencial</h3>
+                        <p>Sistemas solares diseñados para hogares. Instalación profesional, monitoreo en tiempo real y garantía de 25 años en paneles.</p>
+                    </div>
+                    <div class="card">
+                        <h3>🏢 Comercial</h3>
+                        <p>Soluciones escalables para empresas. Reduce costos operativos y mejora tu imagen corporativa con energía limpia.</p>
+                    </div>
+                    <div class="card">
+                        <h3>🔋 Almacenamiento</h3>
+                        <p>Sistemas de baterías de litio para almacenar energía. Autonomía total incluso durante cortes de luz.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="calculator-section">
+            <div class="container">
+                <h2>¿Cuánto puedes ahorrar?</h2>
+                <p>Calcula el potencial de ahorro con nuestros paneles solares</p>
+                <br>
+                <a href="#" class="calculator-btn" onclick="showPage('calculator')">Calculadora Solar 🧮</a>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Beneficios de la Energía Solar</h2>
+                <div class="cards-grid">
+                    <div class="card">
+                        <h3>💰 Ahorro Económico</h3>
+                        <p>Reduce tu factura eléctrica hasta un 90%. Inversión que se paga sola en 4-6 años.</p>
+                    </div>
+                    <div class="card">
+                        <h3>🌱 Amigable con el Medio Ambiente</h3>
+                        <p>Reduce tu huella de carbono significativamente. Una casa solar evita 4 toneladas de CO₂ al año.</p>
+                    </div>
+                    <div class="card">
+                        <h3>📈 Valor de la Propiedad</h3>
+                        <p>Aumenta el valor de tu propiedad hasta un 15%. Inversión inteligente a largo plazo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- DOMOTICA PAGE -->
+    <div id="domotica" class="page">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Domótica Inteligente</h1>
+                <p>Transforma tu hogar en un espacio inteligente, seguro y eficiente</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Soluciones de Automatización</h2>
+                <div class="cards-grid">
+                    <div class="card">
+                        <h3>💡 Iluminación Inteligente</h3>
+                        <p>Control total de la iluminación desde tu smartphone. Programación automática y eficiencia energética.</p>
+                    </div>
+                    <div class="card">
+                        <h3>🌡️ Climatización</h3>
+                        <p>Sistemas de aire acondicionado y calefacción inteligentes. Ahorro energético automático y confort personalizado.</p>
+                    </div>
+                    <div class="card">
+                        <h3>🔒 Seguridad</h3>
+                        <p>Cámaras, alarmas y control de acceso integrados. Monitoreo 24/7 desde cualquier lugar del mundo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Beneficios de la Domótica</h2>
+                <div class="cards-grid">
+                    <div class="card">
+                        <h3>⚡ Eficiencia Energética</h3>
+                        <p>Reduce el consumo eléctrico hasta un 30% con automatización inteligente que se adapta a tus hábitos.</p>
+                    </div>
+                    <div class="card">
+                        <h3>🏠 Comodidad</h3>
+                        <p>Control total desde una sola aplicación. Escenarios personalizados para cada momento del día.</p>
+                    </div>
+                    <div class="card">
+                        <h3>🛡️ Seguridad</h3>
+                        <p>Protección avanzada con alertas inmediatas, grabación en la nube y respuesta automática a emergencias.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- CALCULATOR PAGE -->
+    <div id="calculator" class="page">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Calculadora Solar</h1>
+                <p>Descubre cuánto puedes ahorrar con energía solar</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="calculator-container">
+                <form class="calculator-form" onsubmit="calculateSolar(event)">
+                    <h2 class="section-title">Datos de tu Hogar</h2>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="monthly-bill">Factura Eléctrica Mensual (COP)</label>
+                            <input type="number" id="monthly-bill" name="monthlyBill" required min="50000" max="5000000" step="1000" placeholder="300000">
+                        </div>
+                        <div class="form-group">
+                            <label for="roof-area">Área de Techo Disponible (m²)</label>
+                            <input type="number" id="roof-area" name="roofArea" required min="10" max="500" step="1" placeholder="50">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="city">Ciudad</label>
+                            <select id="city" name="city" required>
+                                <option value="">Selecciona tu ciudad</option>
+                                <option value="bogota">Bogotá</option>
+                                <option value="medellin">Medellín</option>
+                                <option value="cali">Cali</option>
+                                <option value="barranquilla">Barranquilla</option>
+                                <option value="cartagena">Cartagena</option>
+                                <option value="bucaramanga">Bucaramanga</option>
+                                <option value="cucuta">Cúcuta</option>
+                                <option value="ibague">Ibagué</option>
+                                <option value="pereira">Pereira</option>
+                                <option value="manizales">Manizales</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="roof-type">Tipo de Techo</label>
+                            <select id="roof-type" name="roofType" required>
+                                <option value="">Selecciona el tipo</option>
+                                <option value="concrete">Concreto</option>
+                                <option value="metal">Metálico</option>
+                                <option value="tile">Teja</option>
+                                <option value="asbestos">Fibrocemento</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Calcular Ahorro 📊</button>
+                </form>
+
+                <div id="result-card" class="result-card">
+                    <h3>Resultados de tu Proyecto Solar</h3>
+                    <div class="result-value" id="savings-result">$0 COP/mes</div>
+                    <p>Ahorro mensual estimado</p>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 2rem; text-align: center;">
+                        <div>
+                            <h4>Sistema Recomendado</h4>
+                            <div style="font-size: 1.5rem; font-weight: bold;" id="system-size">0 kW</div>
+                        </div>
+                        <div>
+                            <h4>Inversión Inicial</h4>
+                            <div style="font-size: 1.5rem; font-weight: bold;" id="initial-investment">$0 COP</div>
+                        </div>
+                        <div>
+                            <h4>Retorno de Inversión</h4>
+                            <div style="font-size: 1.5rem; font-weight: bold;" id="payback-time">0 años</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <h2 class="section-title">Información Importante</h2>
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <h3>💰 Incentivos Disponibles</h3>
+                            <p>En Colombia puedes deducir hasta el 50% de la inversión en tu declaración de renta. Además, estás exento del IVA en equipos solares.</p>
+                        </div>
+                        <div class="info-card">
+                            <h3>🔧 Proceso de Instalación</h3>
+                            <p>Instalación completa en 1-3 días. Incluye diseño, permisos, instalación, conexión a la red y puesta en marcha del sistema.</p>
+                        </div>
+                        <div class="info-card">
+                            <h3>📞 Siguiente Paso</h3>
+                            <p>¡Contactanos para una cotización personalizada! Nuestros ingenieros evaluarán tu caso específico sin costo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>SolarTech</h3>
+                <p>Especialistas en energía solar y domótica en Colombia. Transformamos hogares en espacios inteligentes y sostenibles.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                    <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    <a href="#" class="social-link" aria-label="WhatsApp">📱</a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Servicios</h3>
+                <ul>
+                    <li>Paneles Solares Residenciales</li>
+                    <li>Sistemas Solares Comerciales</li>
+                    <li>Domótica e Iluminación</li>
+                    <li>Climatización Inteligente</li>
+                    <li>Sistemas de Seguridad</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p>📧 info@solartech.com.co</p>
+                <p>📞 +57 (1) 123-4567</p>
+                <p>📱 +57 300 123 4567</p>
+                <p>📍 Bogotá, Colombia</p>
+            </div>
+            <div class="footer-section">
+                <h3>Horarios</h3>
+                <p>Lunes a Viernes: 8:00 AM - 6:00 PM</p>
+                <p>Sábados: 9:00 AM - 2:00 PM</p>
+                <p>Domingos: Cerrado</p>
+                <p><strong>Emergencias 24/7</strong></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 SolarTech. Todos los derechos reservados. | Diseñado con ❤️ para un futuro sostenible</p>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation Functions
+        function showPage(pageId) {
+            // Hide all pages
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => page.classList.remove('active'));
+            
+            // Show selected page
+            document.getElementById(pageId).classList.add('active');
+            
+            // Update navigation
+            updateNavigation(pageId);
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+
+        function updateNavigation(activePageId) {
+            // Update desktop navigation
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => link.classList.remove('active'));
+            
+            // Update mobile navigation
+            const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+            mobileNavLinks.forEach(link => link.classList.remove('active'));
+            
+            // Find and activate the corresponding link
+            if (activePageId === 'home') {
+                document.querySelector('.nav-link[onclick="showPage(\'home\')"]').classList.add('active');
+                document.querySelector('.mobile-nav-link[onclick*="showPage(\'home\')"]').classList.add('active');
+            } else if (activePageId === 'solar') {
+                document.querySelector('.nav-link[onclick="showPage(\'solar\')"]').classList.add('active');
+                document.querySelector('.mobile-nav-link[onclick*="showPage(\'solar\')"]').classList.add('active');
+            } else if (activePageId === 'domotica') {
+                document.querySelector('.nav-link[onclick="showPage(\'domotica\')"]').classList.add('active');
+                document.querySelector('.mobile-nav-link[onclick*="showPage(\'domotica\')"]').classList.add('active');
+            } else if (activePageId === 'calculator') {
+                document.querySelector('.nav-link[onclick="showPage(\'calculator\')"]').classList.add('active');
+                document.querySelector('.mobile-nav-link[onclick*="showPage(\'calculator\')"]').classList.add('active');
+            }
+        }
+
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('active');
+        }
+
+        function closeMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.remove('active');
+        }
+
+        function scrollToContact() {
+            const contactSection = document.getElementById('contact');
+            contactSection.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Form Submission
+        function submitForm(event) {
+            event.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(event.target);
+            const data = Object.fromEntries(formData);
+            
+            // Simple validation
+            if (!data.name || !data.email || !data.message) {
+                alert('Por favor, completa todos los campos obligatorios.');
+                return;
+            }
+            
+            // Simulate form submission
+            alert('¡Gracias por tu consulta! Te contactaremos pronto.');
+            event.target.reset();
+        }
+
+        // Solar Calculator
+        function calculateSolar(event) {
+            event.preventDefault();
+            
+            const formData = new FormData(event.target);
+            const monthlyBill = parseInt(formData.get('monthlyBill'));
+            const roofArea = parseInt(formData.get('roofArea'));
+            const city = formData.get('city');
+            const roofType = formData.get('roofType');
+            
+            // Solar irradiation by city (kWh/m²/day)
+            const cityIrradiation = {
+                'bogota': 4.2,
+                'medellin': 4.5,
+                'cali': 4.8,
+                'barranquilla': 5.2,
+                'cartagena': 5.1,
+                'bucaramanga': 4.6,
+                'cucuta': 4.4,
+                'ibague': 4.3,
+                'pereira': 4.4,
+                'manizales': 4.3
+            };
+            
+            // Panel efficiency factor by roof type
+            const roofEfficiency = {
+                'concrete': 0.85,
+                'metal': 0.90,
+                'tile': 0.80,
+                'asbestos': 0.75
+            };
+            
+            // Calculations
+            const irradiation = cityIrradiation[city] || 4.3;
+            const efficiency = roofEfficiency[roofType] || 0.8;
+            const electricityRate = 650; // COP per kWh average
+            
+            // Current consumption (kWh/month)
+            const monthlyConsumption = monthlyBill / electricityRate;
+            
+            // System size calculation (kW)
+            const systemSize = Math.min(
+                (monthlyConsumption * 1000) / (irradiation * 30 * efficiency),
+                roofArea * 0.2 // Maximum 200W per m²
+            );
+            
+            // Energy production (kWh/month)
+            const monthlyProduction = systemSize * irradiation * 30 * efficiency / 1000;
+            
+            // Savings calculation
+            const monthlySavings = Math.min(monthlyProduction * electricityRate, monthlyBill * 0.9);
+            
+            // Investment calculation (COP per kW installed)
+            const pricePerKW = 8000000; // 8 million COP per kW
+            const initialInvestment = systemSize * pricePerKW;
+            
+            // Payback time (years)
+            const paybackTime = (initialInvestment / (monthlySavings * 12)).toFixed(1);
+            
+            // Display results
+            document.getElementById('savings-result').textContent = 
+                `${Math.round(monthlySavings).toLocaleString()} COP/mes`;
+            document.getElementById('system-size').textContent = 
+                `${systemSize.toFixed(1)} kW`;
+            document.getElementById('initial-investment').textContent = 
+                `${Math.round(initialInvestment).toLocaleString()} COP`;
+            document.getElementById('payback-time').textContent = 
+                `${paybackTime} años`;
+            
+            document.getElementById('result-card').style.display = 'block';
+            document.getElementById('result-card').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Animation on scroll
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.fade-in');
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        }
+
+        // Event listeners
+        window.addEventListener('scroll', animateOnScroll);
+        window.addEventListener('load', animateOnScroll);
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const mobileMenu = document.getElementById('mobile-menu');
+            const toggleButton = document.querySelector('.mobile-menu-toggle');
+            
+            if (!mobileMenu.contains(event.target) && !toggleButton.contains(event.target)) {
+                mobileMenu.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>
